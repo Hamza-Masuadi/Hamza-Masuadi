@@ -21,9 +21,6 @@ NAME = "HAMZA MASUADI"
 TAGLINE = "SOFTWARE ENGINEER"
 TYPING = ["> software engineer", "> shipping web & mobile apps end to end", "> from database to app store"]
 ABOUT = [
-    "Building a multi-vendor marketplace: customer, seller,",
-    "  courier and admin apps on one backend",
-    "Shipping cross-platform mobile apps and the web apps next to them",
     "Owning the whole thing: APIs, databases, real-time, deploys",
     "Into AI coding tools and agent skills",
 ]
@@ -200,7 +197,7 @@ def build():
     # ---- layout (y coordinates)
     HZ = 250                      # header horizon
     TYPE_Y = 470
-    AB_Y, AB_H = 530, 300
+    AB_Y, AB_H = 530, 176
     ST_Y = AB_Y + AB_H + 40       # stats panel
     ST_H = 310
     CT_Y = ST_Y + ST_H + 40       # contributions panel
